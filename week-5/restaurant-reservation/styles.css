@@ -3,9 +3,105 @@
   Chapter 2
   Programming Assignment
 
-  Author:
-  Date:
-  Filename:
+  Author:Mitchell Hess
+  Date:November, 16, 2026
+  Filename:styles.css
 */
 
-/* Add your CSS styles here */
+
+/*
+  Pragmatic JavaScript
+  Chapter 2
+  Programming Assignment
+
+  Author: Mitchell Hess
+  Date: November 16, 2026
+  Filename: styles.css
+*/
+
+/* Style the webpage background */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #102a43, #176b87, #35a7a0);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Style the main reservation container */
+.form-container {
+  width: 380px;
+  max-width: calc(100% - 70px);
+  padding: 35px;
+  background-color: #fffaf0;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+  border-top: 7px solid #f4a340;
+}
+
+/* Style the form labels */
+label {
+  display: inline-block;
+  font-weight: 600;
+  color: #17324d;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* Style the text and number input fields */
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 22px;
+  border: 2px solid #d5e1e8;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 15px;
+  background-color: #ffffff;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Highlight input fields when selected */
+input[type="text"]:focus,
+input[type="number"]:focus {
+  outline: none;
+  border-color: #229c9a;
+  box-shadow: 0 0 7px rgba(34, 156, 154, 0.35);
+}
+
+/* Style the reservation button */
+input[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #f4a340, #e87932);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Add a hover effect to the reservation button */
+input[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(232, 121, 50, 0.4);
+  background: linear-gradient(135deg, #e87932, #d65b26);
+}
+
+/* Style the reservation confirmation message */
+#message {
+  margin-top: 22px;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #e2f3ed;
+  color: #176b55;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
