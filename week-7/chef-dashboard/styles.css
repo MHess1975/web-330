@@ -3,9 +3,104 @@
   Chapter 3
   Programming Assignment
 
-  Author:
-  Date:
-  Filename:
+  Author:Mitchell Hess
+  Date:November 30, 2026
+  Filename:styles.css
 */
 
-/* Add your CSS styles here */
+
+/*
+  Pragmatic JavaScript
+  Chapter 3
+  Programming Assignment
+
+  Author: Mitchell Hess
+  Date: November 30, 2026
+  Filename: styles.css
+*/
+
+/* General page styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #17212b;
+  color: #ffffff;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+/* Dashboard heading */
+body::before {
+  content: "CHEF DASHBOARD";
+  display: block;
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #f4b942;
+  margin-bottom: 35px;
+}
+
+/* Chef information cards */
+.chef-container {
+  background-color: #243342;
+  border-left: 5px solid #f4b942;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 650px;
+  min-height: 100px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+/* Card hover effect */
+.chef-container:hover {
+  transform: translateY(-3px);
+}
+
+/* Chef names */
+.chef-container h2 {
+  color: #f4b942;
+  margin-top: 0;
+  border-bottom: 1px solid #526475;
+  padding-bottom: 10px;
+}
+
+/* Chef information */
+.chef-container p {
+  color: #e0e6eb;
+  line-height: 1.7;
+  margin: 8px 0;
+}
+
+/* Error messages */
+#error {
+  background-color: #642d32;
+  color: #ffffff;
+  border-left: 5px solid #ff6b6b;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 20px auto;
+  max-width: 650px;
+}
+
+/* Individual chef error messages */
+.chef-container .error-message {
+  color: #ff8585;
+  font-weight: bold;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  body::before {
+    font-size: 24px;
+  }
+
+  .chef-container {
+    padding: 18px;
+  }
+}
