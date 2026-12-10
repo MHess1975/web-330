@@ -6,8 +6,6 @@ const movies = [
   { title: "Interstellar", director: "Christopher Nolan", year: 2014, synopsis: "A journey beyond Earth." }
 ];
 
-let currentMovie = null;
-
 function fetchMovie(title) {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
@@ -22,8 +20,8 @@ document.getElementById("movie-form").addEventListener("submit", async (event) =
   const title = document.getElementById("title-input").value;
 
   try {
-    fetchMovie(title).then(movie => currentMovie = movie);
-    displayMovie(currentMovie);
+    const movie = await fetchMovie(title);
+    displayMovie(movie);
   } catch (err) {
     showError(err);
   }
