@@ -3,9 +3,67 @@
   Chapter 4
   Programming Assignment
 
-  Author:
-  Date:
-  Filename:
+  Author:Mitchell Hess
+  Date:December 9, 2026
+  Filename:styles.css
 */
 
-/* Add your styles here */
+
+/* Style the webpage background and default text */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 40px;
+}
+
+/* Style the main form container */
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Style the movie search input */
+#title-input {
+  width: 70%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Style the search button */
+button {
+  padding: 10px 16px;
+  font-size: 16px;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Change button color when hovering */
+button:hover {
+  background-color: #004c99;
+}
+
+/* Add spacing around movie information */
+#movie-info {
+  margin-top: 25px;
+}
+
+/* Style the movie title */
+#movie-title {
+  color: #0066cc;
+}
+
+/* Style the error message */
+#error-message {
+  color: red;
+  font-weight: bold;
+}
